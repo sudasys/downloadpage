@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050050">
+
+  <title>Descarga S.U.D.A. | Unidad Diagnóstica Auditiva</title>
+
+  <link rel="stylesheet" href="index.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <main class="download-container">
+
+    <!-- PANEL IZQUIERDO -->
+    <section class="brand-panel">
+
+      <div class="brand-content">
+
+        <div class="system-symbol">S</div>
+
+        <h1>
+          BIENVENIDO A
+          <strong>S.U.D.A.</strong>
+        </h1>
+
+        <div class="brand-divider"></div>
+
+        <p class="system-name">
+   
+        </p>
+
+   
+
+      </div>
+
+
+
+    </section>
+
+
+    <!-- PANEL DERECHO -->
+    <section class="download-panel">
+
+      <div class="download-content">
+
+        <!-- LOGO -->
+        <div class="logo-container">
+
+          <div class="audiologo-info">
+ 
+
+          </div>
+
+
+        </div>
+
+
+        <!-- TARJETA DE DESCARGA -->
+        <div class="download-card">
+
+          <div class="download-icon">
+            <svg
+              viewBox="0 0 24 24"
+              width="34"
+              height="34"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <path d="m7 10 5 5 5-5"/>
+              <path d="M12 15V3"/>
+            </svg>
+          </div>
+
+          <h2>Descargar aplicación</h2>
+
+          <p class="card-description">
+            Accede al instalador oficial de S.U.D.A.
+            mediante tu clave de autorización.
+          </p>
+
+
+          <!-- FORMULARIO ORIGINAL -->
+          <form id="formDescarga">
+
+            <label for="clave">
+              Clave de acceso
+            </label>
+
+            <input
+              type="password"
+              id="clave"
+              placeholder="Introduce tu clave"
+              autocomplete="current-password"
+              required
+            >
+
+            <button type="submit" id="btnDescargar">
+
+              <span>Acceder y descargar</span>
+
+              <svg
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+
+            </button>
+
+          </form>
+
+
+          <!-- MENSAJES DEL SCRIPT -->
+          <div id="mensaje" role="status" aria-live="polite"></div>
+
+          <div class="security-note">
+            <span class="security-dot"></span>
+            Acceso protegido y autorizado
+          </div>
+
+        </div>
+
+
+        <div class="download-footer">
+          <p>
+          </p>
+
+          <span>
+            Descarga oficial del software
+          </span>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
